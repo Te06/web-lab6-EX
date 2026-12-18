@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+web-lab6-evidence/
+.npm-cache/
+.tmp/
+*.tsbuildinfo
+playwright-report/
+test-results/
