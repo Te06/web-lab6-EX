@@ -1,4 +1,4 @@
-import { MediaUpload } from '../../ex1/sprint2/MediaUpload';
+import { MediaUpload } from '../ex1/sprint2-MediaUpload';
 
 export function EvidenceUploadForm({ onUploaded }: { onUploaded: () => void }) {
   return <section className="panel upload-panel" aria-labelledby="submit-title">

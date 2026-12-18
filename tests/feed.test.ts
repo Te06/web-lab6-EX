@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { prependUnique } from '../ex0/ex0-2/feedState';
-import { RegistrationSchema, SignInSchema } from '../ex0/ex0-1/credentials';
-import { isAllowedMediaType, matchesImageSignature, MAX_MEDIA_BYTES } from '../ex1/ex1-1/uploadPolicy';
+import { prependUnique } from '../ex0/ex0-2-feedState';
+import { RegistrationSchema, SignInSchema } from '../ex0/ex0-1-credentials';
+import { isAllowedMediaType, matchesImageSignature, MAX_MEDIA_BYTES } from '../ex1/ex1-1-uploadPolicy';
 import type { Post } from '../src/types/post';
 import { detectCredentialPatterns, detectWcagSourceIssues, toolResult } from '../packages/mcp-audit/src/audits';
-import { validatePatchRequest } from '../ex3/ex3-1/approvalGate';
+import { validatePatchRequest } from '../ex3/ex3-1-approvalGate';
 
 const sample: Post = {
   _id: 'post-1', authorUid: 'author-1', username: 'Sample', caption: 'Sample only', mediaUrl: null,

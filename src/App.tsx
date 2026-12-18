@@ -1,13 +1,13 @@
 import { useCallback, useEffect, useState } from 'react';
 import { onAuthStateChanged, signOut, type User } from 'firebase/auth';
-import { auth, firebaseReady } from '../ex0/ex0-1/firebase';
-import { AuthDialog } from '../ex0/ex0-1/AuthDialog';
-import { usePusherDelta } from '../ex0/ex0-2/usePusherDelta';
-import { StoriesStrip } from '../ex0/sprint1/StoriesStrip';
-import { EvidenceUploadForm } from '../ex0/sprint1/EvidenceUploadForm';
-import { PostStream } from '../ex0/sprint1/PostStream';
+import { auth, firebaseReady } from '../ex0/ex0-1-firebase';
+import { AuthDialog } from '../ex0/ex0-1-AuthDialog';
+import { usePusherDelta } from '../ex0/ex0-2-usePusherDelta';
+import { StoriesStrip } from '../ex0/sprint1-StoriesStrip';
+import { EvidenceUploadForm } from '../ex0/sprint1-EvidenceUploadForm';
+import { PostStream } from '../ex0/sprint1-PostStream';
 import { PostSchema, type Post } from './types/post';
-import { CareerSkills } from '../ex3/ex3-2/CareerSkills';
+import { CareerSkills } from '../ex3/ex3-2-CareerSkills';
 
 const demoPost: Post = {
   _id: 'sample-evidence-01', authorUid: 'sample-user', username: 'Minh họa',

@@ -1,5 +1,5 @@
-import type { Post } from '../../src/types/post';
-import { EvidencePostCard } from './EvidencePostCard';
+import type { Post } from '../src/types/post';
+import { EvidencePostCard } from './sprint1-EvidencePostCard';
 
 export function PostStream({ posts, loading }: { posts: Post[]; loading: boolean }) {
   return <section className="stream-section" aria-labelledby="stream-title">

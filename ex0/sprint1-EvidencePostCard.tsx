@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import type { Post } from '../../src/types/post';
+import type { Post } from '../src/types/post';
 
 export function EvidencePostCard({ post }: { post: Post }) {
   const [liked, setLiked] = useState(false);

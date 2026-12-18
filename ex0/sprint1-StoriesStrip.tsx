@@ -1,4 +1,4 @@
-import type { StoryProps } from '../../src/types/post';
+import type { StoryProps } from '../src/types/post';
 
 const sampleStories: StoryProps[] = [
   { id: 'sample-1', label: 'Mẫu nhật ký 01', initials: '01' },

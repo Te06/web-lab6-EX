@@ -1,8 +1,8 @@
 import { openai } from '@ai-sdk/openai';
 import { stepCountIs, ToolLoopAgent, tool } from 'ai';
 import { z } from 'zod/v4';
-import { auditWcagButtons, checkEnvLeaks } from '../../packages/mcp-audit/src/audits';
-import { validatePatchRequest } from '../../ex3/ex3-1/approvalGate';
+import { auditWcagButtons, checkEnvLeaks } from '../packages/mcp-audit/src/audits';
+import { validatePatchRequest } from '../ex3/ex3-1-approvalGate';
 
 const directoryInput = z.object({ dir: z.string().default('.') });
 

@@ -1,6 +1,6 @@
 import { useId, useState, type FormEvent } from 'react';
-import { auth } from '../../ex0/ex0-1/firebase';
-import { ALLOWED_MEDIA_TYPES, isAllowedMediaType, matchesImageSignature, MAX_MEDIA_BYTES } from '../ex1-1/uploadPolicy';
+import { auth } from '../ex0/ex0-1-firebase';
+import { ALLOWED_MEDIA_TYPES, isAllowedMediaType, matchesImageSignature, MAX_MEDIA_BYTES } from './ex1-1-uploadPolicy';
 
 type Props = { onUploaded: () => void };
 type SignResponse = { uploadUrl: string; publicUrl: string };

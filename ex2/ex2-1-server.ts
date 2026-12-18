@@ -1,6 +1,6 @@
 import { McpServer } from '@modelcontextprotocol/server';
 import { z } from 'zod/v4';
-import { auditWcagButtons, checkEnvLeaks, toolResult } from '../../packages/mcp-audit/src/audits';
+import { auditWcagButtons, checkEnvLeaks, toolResult } from '../packages/mcp-audit/src/audits';
 
 const issueSchema = z.object({ file: z.string(), code: z.string(), message: z.string() });
 const resultSchema = z.object({ directory: z.string(), issues: z.array(issueSchema) });

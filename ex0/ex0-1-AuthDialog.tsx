@@ -1,7 +1,7 @@
 import { useId, useState, type FormEvent } from 'react';
 import { createUserWithEmailAndPassword, signInWithEmailAndPassword, updateProfile } from 'firebase/auth';
-import { auth } from './firebase';
-import { RegistrationSchema, SignInSchema } from './credentials';
+import { auth } from './ex0-1-firebase';
+import { RegistrationSchema, SignInSchema } from './ex0-1-credentials';
 
 type Props = { onClose: () => void };
 

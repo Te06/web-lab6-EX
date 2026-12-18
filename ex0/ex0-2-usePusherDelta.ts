@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import Pusher from 'pusher-js';
-import { PostSchema, type Post } from '../../src/types/post';
-import { prependUnique } from './feedState';
+import { PostSchema, type Post } from '../src/types/post';
+import { prependUnique } from './ex0-2-feedState';
 
 export function usePusherDelta(initialPosts: Post[]) {
   const [posts, setPosts] = useState<Post[]>(initialPosts);

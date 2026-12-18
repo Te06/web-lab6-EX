@@ -5,8 +5,8 @@ import { getSignedUrl } from '@aws-sdk/s3-request-presigner';
 import { z } from 'zod';
 import Pusher from 'pusher';
 import { verifyFirebaseToken } from './auth';
-import { PostModel } from '../../../ex1/ex1-2/Post';
-import { ALLOWED_MEDIA_TYPES, MAX_MEDIA_BYTES } from '../../../ex1/ex1-1/uploadPolicy';
+import { PostModel } from '../../../ex1/ex1-2-Post';
+import { ALLOWED_MEDIA_TYPES, MAX_MEDIA_BYTES } from '../../../ex1/ex1-1-uploadPolicy';
 
 const router = Router();
 const SignRequestSchema = z.object({ mimeType: z.enum(ALLOWED_MEDIA_TYPES), size: z.number().int().positive().max(MAX_MEDIA_BYTES) }).strict();
